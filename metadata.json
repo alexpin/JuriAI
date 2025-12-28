@@ -1,0 +1,8 @@
+{
+  "name": "JuriAi Versión dos funcional",
+  "description": "Plataforma de inteligencia jurídica de próxima generación con análisis de documentos impulsado por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
